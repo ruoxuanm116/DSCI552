@@ -1,0 +1,16 @@
+{
+  "train_dir": "Data/seg_train/seg_train",
+  "test_dir": "Data/seg_test",
+  "classes": [
+    "buildings",
+    "desert",
+    "forest",
+    "glacier",
+    "mountain",
+    "sea",
+    "street"
+  ],
+  "n_train": 12827,
+  "n_val": 3207,
+  "n_test": 3400
+}

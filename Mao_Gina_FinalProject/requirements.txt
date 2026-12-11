@@ -1,0 +1,10 @@
+keras==3.12.4
+torch==2.14.1
+torchvision==0.29.1
+numpy==2.2.6
+pandas==2.3.3
+scikit-learn==1.7.2
+matplotlib==3.10.9
+pillow==12.3.0
+jupyter==1.1.1
+wandb==0.31.3

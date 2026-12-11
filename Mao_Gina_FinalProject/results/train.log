@@ -1,0 +1,262 @@
+{
+  "train_dir": "Data/seg_train/seg_train",
+  "test_dir": "Data/seg_test",
+  "classes": [
+    "buildings",
+    "desert",
+    "forest",
+    "glacier",
+    "mountain",
+    "sea",
+    "street"
+  ],
+  "n_train": 12827,
+  "n_val": 3207,
+  "n_test": 3400
+}
+===== ResNet50: trainable params = 526,855 (frozen backbone params = 23,587,712) =====
+Epoch 1/50 - 33s - loss 0.4028 - acc 0.8757 - val_loss 0.3017 - val_acc 0.9196 *
+Epoch 2/50 - 33s - loss 0.2999 - acc 0.9096 - val_loss 0.2880 - val_acc 0.9202 *
+Epoch 3/50 - 33s - loss 0.2874 - acc 0.9139 - val_loss 0.2854 - val_acc 0.9233 *
+Epoch 4/50 - 33s - loss 0.2726 - acc 0.9206 - val_loss 0.2919 - val_acc 0.9146
+Epoch 5/50 - 33s - loss 0.2640 - acc 0.9223 - val_loss 0.2809 - val_acc 0.9255 *
+Epoch 6/50 - 33s - loss 0.2666 - acc 0.9224 - val_loss 0.2607 - val_acc 0.9295 *
+Epoch 7/50 - 33s - loss 0.2555 - acc 0.9255 - val_loss 0.2839 - val_acc 0.9220
+Epoch 8/50 - 33s - loss 0.2613 - acc 0.9253 - val_loss 0.2732 - val_acc 0.9233
+Epoch 9/50 - 33s - loss 0.2514 - acc 0.9291 - val_loss 0.2872 - val_acc 0.9242
+Epoch 10/50 - 33s - loss 0.2549 - acc 0.9249 - val_loss 0.2606 - val_acc 0.9305 *
+Epoch 11/50 - 33s - loss 0.2493 - acc 0.9293 - val_loss 0.2730 - val_acc 0.9292
+Epoch 12/50 - 33s - loss 0.2501 - acc 0.9266 - val_loss 0.2807 - val_acc 0.9261
+Epoch 13/50 - 33s - loss 0.2489 - acc 0.9256 - val_loss 0.2585 - val_acc 0.9302 *
+Epoch 14/50 - 33s - loss 0.2387 - acc 0.9306 - val_loss 0.3055 - val_acc 0.9208
+Epoch 15/50 - 33s - loss 0.2440 - acc 0.9270 - val_loss 0.2736 - val_acc 0.9295
+Epoch 16/50 - 33s - loss 0.2395 - acc 0.9311 - val_loss 0.2712 - val_acc 0.9245
+Epoch 17/50 - 33s - loss 0.2332 - acc 0.9321 - val_loss 0.2748 - val_acc 0.9236
+Epoch 18/50 - 33s - loss 0.2403 - acc 0.9316 - val_loss 0.2967 - val_acc 0.9164
+Epoch 19/50 - 33s - loss 0.2395 - acc 0.9294 - val_loss 0.2735 - val_acc 0.9308
+Epoch 20/50 - 33s - loss 0.2340 - acc 0.9321 - val_loss 0.2734 - val_acc 0.9286
+Epoch 21/50 - 33s - loss 0.2259 - acc 0.9365 - val_loss 0.2807 - val_acc 0.9214
+Epoch 22/50 - 33s - loss 0.2320 - acc 0.9332 - val_loss 0.2630 - val_acc 0.9264
+Epoch 23/50 - 33s - loss 0.2313 - acc 0.9347 - val_loss 0.2676 - val_acc 0.9273
+Early stopping at epoch 23; best epoch = 13
+{
+  "best_epoch": 13,
+  "epochs_run": 23,
+  "train": {
+    "accuracy": 0.9529897871676931,
+    "precision_macro": 0.9539935198943182,
+    "recall_macro": 0.9550474990524959,
+    "f1_macro": 0.9544596882684032,
+    "auc_macro": 0.9976699165894901,
+    "precision_weighted": 0.9527532169497892,
+    "recall_weighted": 0.9529897871676931,
+    "f1_weighted": 0.9528107318483278,
+    "auc_weighted": 0.9975404053823481
+  },
+  "val": {
+    "accuracy": 0.9301527907701902,
+    "precision_macro": 0.9320517286598718,
+    "recall_macro": 0.9326584026816064,
+    "f1_macro": 0.9321705261837405,
+    "auc_macro": 0.9945756706652763,
+    "precision_weighted": 0.9303224973877307,
+    "recall_weighted": 0.9301527907701902,
+    "f1_weighted": 0.9300548484272528,
+    "auc_weighted": 0.9943114882847808
+  },
+  "test": {
+    "accuracy": 0.9302941176470588,
+    "precision_macro": 0.9321211770651254,
+    "recall_macro": 0.934015419196778,
+    "f1_macro": 0.9329222578827245,
+    "auc_macro": 0.9955297873292294,
+    "precision_weighted": 0.9298057189162864,
+    "recall_weighted": 0.9302941176470588,
+    "f1_weighted": 0.9298969054104655,
+    "auc_weighted": 0.9951767113187765
+  }
+}
+===== ResNet101: trainable params = 526,855 (frozen backbone params = 42,658,176) =====
+Epoch 1/50 - 50s - loss 0.4072 - acc 0.8739 - val_loss 0.3064 - val_acc 0.9177 *
+Epoch 2/50 - 49s - loss 0.3005 - acc 0.9118 - val_loss 0.3017 - val_acc 0.9161 *
+Epoch 3/50 - 49s - loss 0.2883 - acc 0.9117 - val_loss 0.2884 - val_acc 0.9220 *
+Epoch 4/50 - 50s - loss 0.2728 - acc 0.9205 - val_loss 0.2809 - val_acc 0.9174 *
+Epoch 5/50 - 49s - loss 0.2579 - acc 0.9227 - val_loss 0.2631 - val_acc 0.9317 *
+Epoch 6/50 - 49s - loss 0.2612 - acc 0.9220 - val_loss 0.2620 - val_acc 0.9292 *
+Epoch 7/50 - 49s - loss 0.2576 - acc 0.9247 - val_loss 0.2763 - val_acc 0.9211
+Epoch 8/50 - 49s - loss 0.2516 - acc 0.9273 - val_loss 0.2680 - val_acc 0.9289
+Epoch 9/50 - 49s - loss 0.2497 - acc 0.9254 - val_loss 0.2663 - val_acc 0.9252
+Epoch 10/50 - 49s - loss 0.2500 - acc 0.9270 - val_loss 0.2692 - val_acc 0.9283
+Epoch 11/50 - 49s - loss 0.2497 - acc 0.9290 - val_loss 0.2872 - val_acc 0.9143
+Epoch 12/50 - 49s - loss 0.2467 - acc 0.9301 - val_loss 0.2664 - val_acc 0.9273
+Epoch 13/50 - 49s - loss 0.2440 - acc 0.9301 - val_loss 0.2538 - val_acc 0.9267 *
+Epoch 14/50 - 49s - loss 0.2370 - acc 0.9323 - val_loss 0.2791 - val_acc 0.9261
+Epoch 15/50 - 49s - loss 0.2399 - acc 0.9291 - val_loss 0.2707 - val_acc 0.9308
+Epoch 16/50 - 49s - loss 0.2459 - acc 0.9286 - val_loss 0.2783 - val_acc 0.9261
+Epoch 17/50 - 49s - loss 0.2317 - acc 0.9354 - val_loss 0.2719 - val_acc 0.9267
+Epoch 18/50 - 49s - loss 0.2456 - acc 0.9317 - val_loss 0.2687 - val_acc 0.9295
+Epoch 19/50 - 49s - loss 0.2358 - acc 0.9316 - val_loss 0.2709 - val_acc 0.9311
+Epoch 20/50 - 49s - loss 0.2334 - acc 0.9344 - val_loss 0.2701 - val_acc 0.9289
+Epoch 21/50 - 49s - loss 0.2300 - acc 0.9342 - val_loss 0.2798 - val_acc 0.9277
+Epoch 22/50 - 49s - loss 0.2321 - acc 0.9343 - val_loss 0.2656 - val_acc 0.9236
+Epoch 23/50 - 49s - loss 0.2336 - acc 0.9336 - val_loss 0.2545 - val_acc 0.9286
+Early stopping at epoch 23; best epoch = 13
+{
+  "best_epoch": 13,
+  "epochs_run": 23,
+  "train": {
+    "accuracy": 0.9505730100569112,
+    "precision_macro": 0.9531833136959139,
+    "recall_macro": 0.9524509536912091,
+    "f1_macro": 0.9523533718401331,
+    "auc_macro": 0.997529349808091,
+    "precision_weighted": 0.9512057306710426,
+    "recall_weighted": 0.9505730100569112,
+    "f1_weighted": 0.95039688381859,
+    "auc_weighted": 0.9973869810575983
+  },
+  "val": {
+    "accuracy": 0.9267227938883692,
+    "precision_macro": 0.9299528104678717,
+    "recall_macro": 0.9288539169307573,
+    "f1_macro": 0.9287073165007117,
+    "auc_macro": 0.9948545016024078,
+    "precision_weighted": 0.9275424444075816,
+    "recall_weighted": 0.9267227938883692,
+    "f1_weighted": 0.9263925771090805,
+    "auc_weighted": 0.9945731760294017
+  },
+  "test": {
+    "accuracy": 0.9314705882352942,
+    "precision_macro": 0.9340695380135416,
+    "recall_macro": 0.9353115616359257,
+    "f1_macro": 0.9343697912535723,
+    "auc_macro": 0.9952707877727286,
+    "precision_weighted": 0.9315600223591691,
+    "recall_weighted": 0.9314705882352942,
+    "f1_weighted": 0.9311609006485406,
+    "auc_weighted": 0.9949077648210126
+  }
+}
+===== EfficientNetB0: trainable params = 330,247 (frozen backbone params = 4,049,571) =====
+Epoch 1/50 - 38s - loss 0.3934 - acc 0.8776 - val_loss 0.2891 - val_acc 0.9167 *
+Epoch 2/50 - 38s - loss 0.2875 - acc 0.9149 - val_loss 0.3196 - val_acc 0.9121
+Epoch 3/50 - 38s - loss 0.2737 - acc 0.9213 - val_loss 0.3025 - val_acc 0.9099
+Epoch 4/50 - 38s - loss 0.2541 - acc 0.9271 - val_loss 0.2883 - val_acc 0.9149 *
+Epoch 5/50 - 38s - loss 0.2432 - acc 0.9299 - val_loss 0.3154 - val_acc 0.9102
+Epoch 6/50 - 38s - loss 0.2455 - acc 0.9318 - val_loss 0.2781 - val_acc 0.9255 *
+Epoch 7/50 - 38s - loss 0.2342 - acc 0.9348 - val_loss 0.3164 - val_acc 0.9055
+Epoch 8/50 - 38s - loss 0.2308 - acc 0.9365 - val_loss 0.2914 - val_acc 0.9208
+Epoch 9/50 - 38s - loss 0.2334 - acc 0.9365 - val_loss 0.2993 - val_acc 0.9202
+Epoch 10/50 - 38s - loss 0.2324 - acc 0.9388 - val_loss 0.2888 - val_acc 0.9264
+Epoch 11/50 - 38s - loss 0.2309 - acc 0.9376 - val_loss 0.2962 - val_acc 0.9245
+Epoch 12/50 - 38s - loss 0.2334 - acc 0.9374 - val_loss 0.3095 - val_acc 0.9183
+Epoch 13/50 - 38s - loss 0.2296 - acc 0.9389 - val_loss 0.2888 - val_acc 0.9211
+Epoch 14/50 - 38s - loss 0.2269 - acc 0.9427 - val_loss 0.3035 - val_acc 0.9252
+Epoch 15/50 - 38s - loss 0.2317 - acc 0.9407 - val_loss 0.3268 - val_acc 0.9111
+Epoch 16/50 - 38s - loss 0.2293 - acc 0.9404 - val_loss 0.3089 - val_acc 0.9202
+Early stopping at epoch 16; best epoch = 6
+{
+  "best_epoch": 6,
+  "epochs_run": 16,
+  "train": {
+    "accuracy": 0.9484680751539721,
+    "precision_macro": 0.9505445191355932,
+    "recall_macro": 0.9502163405739378,
+    "f1_macro": 0.9499648568946301,
+    "auc_macro": 0.9975428901429265,
+    "precision_weighted": 0.9489008840600269,
+    "recall_weighted": 0.9484680751539721,
+    "f1_weighted": 0.948246528701109,
+    "auc_weighted": 0.9974077604188879
+  },
+  "val": {
+    "accuracy": 0.9254755222949798,
+    "precision_macro": 0.9283526865985634,
+    "recall_macro": 0.9273989728521279,
+    "f1_macro": 0.9268927915769802,
+    "auc_macro": 0.9945345506270108,
+    "precision_weighted": 0.9266329288571532,
+    "recall_weighted": 0.9254755222949798,
+    "f1_weighted": 0.9250160061294656,
+    "auc_weighted": 0.9942760272052173
+  },
+  "test": {
+    "accuracy": 0.9173529411764706,
+    "precision_macro": 0.9205583474311985,
+    "recall_macro": 0.92117394427782,
+    "f1_macro": 0.9200161550205522,
+    "auc_macro": 0.9939873049314081,
+    "precision_weighted": 0.9182706682151329,
+    "recall_weighted": 0.9173529411764706,
+    "f1_weighted": 0.916864025942761,
+    "auc_weighted": 0.993571115739932
+  }
+}
+===== VGG16: trainable params = 133,639 (frozen backbone params = 14,714,688) =====
+Epoch 1/50 - 33s - loss 0.5014 - acc 0.8393 - val_loss 0.3644 - val_acc 0.8921 *
+Epoch 2/50 - 33s - loss 0.3552 - acc 0.8856 - val_loss 0.3474 - val_acc 0.9015 *
+Epoch 3/50 - 33s - loss 0.3457 - acc 0.8908 - val_loss 0.3648 - val_acc 0.8983
+Epoch 4/50 - 33s - loss 0.3248 - acc 0.8972 - val_loss 0.3318 - val_acc 0.9012 *
+Epoch 5/50 - 33s - loss 0.3122 - acc 0.9015 - val_loss 0.3108 - val_acc 0.9118 *
+Epoch 6/50 - 33s - loss 0.3124 - acc 0.9015 - val_loss 0.3257 - val_acc 0.9086
+Epoch 7/50 - 33s - loss 0.3033 - acc 0.9044 - val_loss 0.3283 - val_acc 0.9096
+Epoch 8/50 - 33s - loss 0.3017 - acc 0.9054 - val_loss 0.3365 - val_acc 0.8990
+Epoch 9/50 - 33s - loss 0.2976 - acc 0.9057 - val_loss 0.3441 - val_acc 0.9024
+Epoch 10/50 - 33s - loss 0.2918 - acc 0.9107 - val_loss 0.3233 - val_acc 0.9065
+Epoch 11/50 - 33s - loss 0.2931 - acc 0.9061 - val_loss 0.3591 - val_acc 0.9012
+Epoch 12/50 - 33s - loss 0.2855 - acc 0.9130 - val_loss 0.3349 - val_acc 0.9018
+Epoch 13/50 - 33s - loss 0.2909 - acc 0.9076 - val_loss 0.3478 - val_acc 0.8980
+Epoch 14/50 - 33s - loss 0.2827 - acc 0.9130 - val_loss 0.3217 - val_acc 0.9089
+Epoch 15/50 - 33s - loss 0.2760 - acc 0.9145 - val_loss 0.3400 - val_acc 0.9005
+Early stopping at epoch 15; best epoch = 5
+{
+  "best_epoch": 5,
+  "epochs_run": 15,
+  "train": {
+    "accuracy": 0.9261713572932097,
+    "precision_macro": 0.9282343967210614,
+    "recall_macro": 0.9278310156166107,
+    "f1_macro": 0.9275437840424547,
+    "auc_macro": 0.9947388930593938,
+    "precision_weighted": 0.9264234025558845,
+    "recall_weighted": 0.9261713572932097,
+    "f1_weighted": 0.9257881437012817,
+    "auc_weighted": 0.9945125181914559
+  },
+  "val": {
+    "accuracy": 0.9117555347676957,
+    "precision_macro": 0.9149420308939519,
+    "recall_macro": 0.9131625792761584,
+    "f1_macro": 0.9130665030213639,
+    "auc_macro": 0.9917509487010381,
+    "precision_weighted": 0.9129884138513712,
+    "recall_weighted": 0.9117555347676957,
+    "f1_weighted": 0.9113309553046246,
+    "auc_weighted": 0.9914861310225004
+  },
+  "test": {
+    "accuracy": 0.9029411764705882,
+    "precision_macro": 0.9052020809330724,
+    "recall_macro": 0.9060264406490689,
+    "f1_macro": 0.9050630620142017,
+    "auc_macro": 0.9901511272433545,
+    "precision_weighted": 0.9029659325392908,
+    "recall_weighted": 0.9029411764705882,
+    "f1_weighted": 0.9023506886364002,
+    "auc_weighted": 0.989623131626969
+  }
+}
+         model split  accuracy  precision_macro  recall_macro  f1_macro  auc_macro  precision_weighted  recall_weighted  f1_weighted  auc_weighted
+      ResNet50 train    0.9530           0.9540        0.9550    0.9545     0.9977              0.9528           0.9530       0.9528        0.9975
+      ResNet50   val    0.9302           0.9321        0.9327    0.9322     0.9946              0.9303           0.9302       0.9301        0.9943
+      ResNet50  test    0.9303           0.9321        0.9340    0.9329     0.9955              0.9298           0.9303       0.9299        0.9952
+     ResNet101 train    0.9506           0.9532        0.9525    0.9524     0.9975              0.9512           0.9506       0.9504        0.9974
+     ResNet101   val    0.9267           0.9300        0.9289    0.9287     0.9949              0.9275           0.9267       0.9264        0.9946
+     ResNet101  test    0.9315           0.9341        0.9353    0.9344     0.9953              0.9316           0.9315       0.9312        0.9949
+EfficientNetB0 train    0.9485           0.9505        0.9502    0.9500     0.9975              0.9489           0.9485       0.9482        0.9974
+EfficientNetB0   val    0.9255           0.9284        0.9274    0.9269     0.9945              0.9266           0.9255       0.9250        0.9943
+EfficientNetB0  test    0.9174           0.9206        0.9212    0.9200     0.9940              0.9183           0.9174       0.9169        0.9936
+         VGG16 train    0.9262           0.9282        0.9278    0.9275     0.9947              0.9264           0.9262       0.9258        0.9945
+         VGG16   val    0.9118           0.9149        0.9132    0.9131     0.9918              0.9130           0.9118       0.9113        0.9915
+         VGG16  test    0.9029           0.9052        0.9060    0.9051     0.9902              0.9030           0.9029       0.9024        0.9896
